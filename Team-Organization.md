@@ -1,0 +1,28 @@
+# Team Organization
+
+1) Exchange contact information with everyone on your team: 
+ - We exchanged contact information.
+
+2) Determine a time for team meetings that is agreeable to everyone on the team.
+ - Wednesdays at 6pm
+
+3) Choose online communication method
+ - Discord
+
+4) Establish a minimum frequency for message checking
+ - Twice a day with notifications enabled 
+
+5) Discuss options, approaches, what will be involved with your project.
+ - Will be developing an Ionic app.
+
+6) Elect a team captain.
+ - Rohan (@rohanbsher)
+
+7) Select roles and designate responsibilities for all team members
+ - Editor: @rohanbsher
+ - Tester: @pkellz
+ - Researcher: @maheedhar1998, @samuelmenkus
+ - Repo Master: @pkellz
+ - Optimist - Pessimist - Analyst: @rohanbsher, @Jj139872
+
+8) Develop a set of team process guidelines
