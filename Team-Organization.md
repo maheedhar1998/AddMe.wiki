@@ -26,3 +26,11 @@
  - Optimist - Pessimist - Analyst: @rohanbsher, @Jj139872
 
 8) Develop a set of team process guidelines
+ - Team name, mission and objectives
+ - Member contact information
+   - Refer to number 1 in Team Organization
+ - Meeting times, and guidelines
+   - Refer to number 2 in Team Organization
+ - Roles
+   - Refer to number 7 in Team Organization
+ - How conflicts will be resolved
