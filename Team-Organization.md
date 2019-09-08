@@ -4,7 +4,7 @@
  - We exchanged contact information.
 
 2) Determine a time for team meetings that is agreeable to everyone on the team.
- - Wednesdays at 6pm
+ - Wednesdays at 6 pm
 
 3) Choose online communication method
  - Discord
@@ -26,7 +26,7 @@
  - Optimist - Pessimist - Analyst: @rohanbsher, @Jj139872
 
 8) Develop a set of team process guidelines
- - Team name, mission and objectives
+ - Team name, mission, and objectives
  - Member contact information
    - Refer to number 1 in Team Organization
  - Meeting times, and guidelines
@@ -34,3 +34,7 @@
  - Roles
    - Refer to number 7 in Team Organization
  - How conflicts will be resolved
+   - If there is ever a conflict between team members, It's important to talk to the captain as soon as possible and we 
+     will figure it out together. If the conflict can't be solved by talking to captain a team meeting would be arranged 
+     and all the members will work together to resolve the issue. The last stage would be to approach the professor and 
+     get his help and input on the conflict.
