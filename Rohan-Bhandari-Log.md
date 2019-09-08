@@ -1,1 +1,2 @@
+9/8/2019
 Had our first meeting which was very productive. Figured out the roles and responsibilities of everyone in the team. Decided about weekly meeting times and general plan for the rest of the semester.
