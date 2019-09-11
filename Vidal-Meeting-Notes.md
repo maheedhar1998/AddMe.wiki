@@ -4,6 +4,7 @@ Mobile app for people to share information via QR codes.
 
 Will use ionic framework with firebase.
 
+Good. 👍 
 
 # Team
 
