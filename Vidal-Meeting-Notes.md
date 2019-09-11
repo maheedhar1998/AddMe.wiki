@@ -1,3 +1,10 @@
+### Sep 11, 2019
+
+Mobile app for people to share information via QR codes.
+
+Will use ionic framework with firebase.
+
+
 # Team
 
 * Patrick Scott [@pkellz](https://github.com/pkellz)
