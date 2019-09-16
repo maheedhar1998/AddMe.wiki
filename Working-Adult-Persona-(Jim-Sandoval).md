@@ -19,3 +19,4 @@ However, he dropped out of college after a year of study as a mechanical enginee
 Since then his mother has finally passed away, but he decided not to go back to college, instead he has focused on his job and has obtained some certifications in the automotive industry. He does not have to worry about paying rent, or a mortgage because he is living in the same house that he grew up in, and his mother before him.
 
 He has hobbies that he does when he has free time in which he posts images of what he has accomplished to his social media accounts. And, when he meets other people who share his hobbies he likes to trade contact information with them so that he can stay in touch. However, he would like a better way to share more detailed information so that he can find their social media accounts faster.
+***
