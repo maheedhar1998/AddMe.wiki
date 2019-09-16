@@ -1,7 +1,7 @@
 # Week of September 9, 2019 through September 15, 2019
 Went to first meeting with Dr. Vidal.
 Met with team about upcoming milestones.
-Crafted a Persona.
+Crafted a Persona (Working Adult - Jim Sandoval).
 Updated Personal Log.
 ***
 # Week of September 2, 2019 through September 8, 2019
