@@ -5,7 +5,7 @@ John is an 25-year old technical recruiter looking to hire technical talent.
 
 When John was a kid, he loved to tamper with computers. He would often take apart his electronic toys to see what was inside of them. His admiration of computers drove him to work in a computer repair shop when he was 16. John worked at that repair shop until he went off to college and got his Bachelor's degree in computer science.
 
-John is very smart and he is a stickler about doing things as efficiently as possible. He's always looking for a faster and better solution. In his free time, John likes to solve puzzles and play strategy games. He is an MLG-enthusiast and he also likes riding motorcycles.
+John is very smart and he is a stickler for doing things efficiently. He's always looking for a faster and better solution. In his free time, John likes to solve puzzles and play strategy games. He is an MLG-enthusiast and he also likes riding motorcycles.
 
 **Career Life**
 
@@ -15,7 +15,7 @@ John actively participates in the career fairs and networking events on college 
 
 **Social Life**
 
-John is a very avid social media user. He is constantly perusing LinkedIn, Instagram, and Facebook. John likes to connect and keep in contact with any new people that he meets via social media. He finds exchanging contact information to be a hassle sometimes, particularly when he is exchanging information with a group of people. Many people have long and drawn out usernames that are easy to misspell and take a long time to type out. There are also issues of multiple people having similar names. If John wanted to add a potential hire he just met named Ashley Smith as a LinkedIn friend, he would have a very hard time pinpointing which account is the account he is looking for.
+John is an avid social media user. He is constantly perusing LinkedIn, Instagram, and Facebook. John likes to connect and keep in contact with any new people that he meets via social media. He finds exchanging contact information to be a hassle sometimes, particularly when he is exchanging information with a group of people. Many people have long and drawn out usernames that are easy to misspell and take a long time to type out. There are also issues of multiple people having similar names. If John wanted to add a potential hire he just met named Ashley Smith as a LinkedIn friend, he would have a very hard time pinpointing which account is the account he is looking for.
 
 **Future goals**
 
