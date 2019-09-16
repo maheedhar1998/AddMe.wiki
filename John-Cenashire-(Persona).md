@@ -1,5 +1,5 @@
 ![](https://lh6.googleusercontent.com/DDfz3jNDEO_tS6sGNfc29UNNEi7puHRFNFPXW7JwhdI0IfAhIqX1uImOgKyXLg7w11o2F4iWS2EVVL7hWYDs=w3170-h1405-rw)
-John is a sophomore computer science student looking to get an internship in the near future.
+John is an 19 year old sophomore computer science student looking to get an internship in the near future.
 
 **Background**
 
