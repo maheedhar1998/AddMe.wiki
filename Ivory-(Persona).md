@@ -5,10 +5,10 @@ Ivory is a 20 year old student at Aiken Technical College. She just started her 
 #### Background
 Ivory has been interested in medical science for quite a few years now. She has been taking medicine related classes all throughout high school and decided to major in medical coding. She is from a small town in Florida and is the first one in her family to major in medicine related study. 
 
-Also, Ivory also loves travelling to new places and meeting new people. She has been all over the United States and has friends in all these places. She considers herself an extrovert and is a heavy social media user. 
+Ivory also loves traveling to new places and meeting new people. She has been all over the United States and has friends in all places. She considers herself an extrovert and is a heavy social media user. 
 
 #### Goals
-Ivory is eager to connect with potential employers and wants to make it as easy as possible for them to reach her as well. She attends as many job fairs as she can and even personally visits employers in the area in order to increase her chances of an internship. She still wishes there was an easier way to share her information with potential employers. 
+Ivory is eager to connect with potential employers and wants to make it as easy as possible for them to reach her as well. She attends as many job fairs as she can and even personally visits employers in the area in order to increase her chances of getting an internship. She still wishes there was an easier way to share her information with potential employers. 
 
 Ivory also wants to be able to share her contact information with classmates. Majority of her assignments are benefited by collaboration with other students. Therefore, she shares contact info with everyone in the class but often times feels it is difficult to get to everyone. 
 
