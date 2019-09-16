@@ -1,4 +1,5 @@
 https://user-images.githubusercontent.com/32313683/64932425-df5afc80-d80c-11e9-8648-fa9146042973.jpg
+
 Ivory is a 20 year old student at Aiken Technical College. She just started her 3rd year there and is looking for internships for next summer. 
 
 Background:
