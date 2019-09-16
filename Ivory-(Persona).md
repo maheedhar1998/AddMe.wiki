@@ -2,7 +2,7 @@
 
 Ivory is a 20 year old student at Aiken Technical College. She just started her 3rd year there and is looking for internships for next summer. 
 
-Background:
+**Background**
 Ivory has been interested in medical science for quite a few years now. She has been taking medicine related classes all throughout high school and decided to major in medical coding. She is from a small town in Florida and is the first one in her family to major in medicine related study. 
 
 Also, Ivory also loves travelling to new places and meeting new people. She has been all over the United States and has friends in all these places. She considers herself an extrovert and is a heavy social media user. 
