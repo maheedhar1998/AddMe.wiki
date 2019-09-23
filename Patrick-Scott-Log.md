@@ -5,3 +5,6 @@ Started first personal log. Added milestones to issues.
 # 9/15/19
 
 Completed the technical recruiter persona (John Cenashire)
+
+# 9/22/19
+Met with group member to draw up rough designs. Updated Personal Log.
