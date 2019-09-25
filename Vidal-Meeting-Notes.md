@@ -1,4 +1,15 @@
+### Sep 25, 2019
+Did not attend:
+* Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
+
+Discussed [#13](../issues/13) and [#12](../issues/12).
+
+Discussed upcoming milestones.
+
+Everyone has started learning ionic. 👍 
+
 ### Sep 11, 2019
+
 
 Mobile app for people to share information via QR codes.
 
