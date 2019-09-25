@@ -1,2 +1,8 @@
+### 9/22/2019
+Met with the group members, research and worked on Rough Designs. Getting ready to do Detail Designs.
+
+### 9/15/2019
+Met with the group members and completed the Project description and explained what problem we're solving with our app and how our app will function. 
+
 ### 9/8/2019
 Had our first meeting which was very productive. Figured out the roles and responsibilities of everyone in the team. Decided about weekly meeting times and general plan for the rest of the semester.
