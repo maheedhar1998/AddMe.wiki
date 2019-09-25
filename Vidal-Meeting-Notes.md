@@ -1,5 +1,5 @@
 ### Sep 25, 2019
-Did not attend:
+Late:
 * Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
 
 Discussed [#13](../issues/13) and [#12](../issues/12).
