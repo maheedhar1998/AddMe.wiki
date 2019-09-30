@@ -1,3 +1,6 @@
+# Sep. 29, 2019
+Worked on the Deatailed Designs for a few days.  Helped redesign the home page. Also did final touch ups on stylizing the design.
+
 # Sep. 22, 2019
 Did some research on the necessary libraries for our project. Also supervised the rough design process.
 
