@@ -15,11 +15,13 @@
 * Went to first meeting with Dr. Vidal.
 * Met with team about upcoming milestones.
 * Crafted a Persona (Working Adult - Jim Sandoval).
+  * Uploaded the persona to Wiki under "Jim Sandoval (Persona)".
 * Updated Personal Log.
 ***
 ### Week of September 2, 2019 through September 8, 2019
 * Started personal log.
 * Met with the team.
 * Helped add milestones to issues, and helped with team organization.
-* Downloaded Node.js. Downloaded the ionic framework.
+* Downloaded Node.js.
+* Downloaded the ionic framework.
 ***
