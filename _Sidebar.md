@@ -1,3 +1,3 @@
 ### Personas
 
-[Ivory](https://github.com/SCCapstone/AddMe/wiki/Ivory-(Persona))
+[__Ivory__](https://github.com/SCCapstone/AddMe/wiki/Ivory-(Persona))
