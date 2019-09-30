@@ -1,17 +1,25 @@
+### Week of September 23, 2019 through September 29, 2019
+* Went to meeting with Dr. Vidal.
+* Met with team about detailed designs.
+* Uploaded designs to Wiki under "Design".
+  * Uploaded Pictures.
+  * Described how they are related.
+* Updated Personal Log.
+***
 ### Week of September 16, 2019 through September 22, 2019
-Met with group member about rough designs.
-Uploaded designs to Wiki under "Rough Designs".
-Updated Personal Log.
+* Met with group member about rough designs.
+* Uploaded designs to Wiki under "Rough Designs".
+* Updated Personal Log.
 ***
 ### Week of September 9, 2019 through September 15, 2019
-Went to first meeting with Dr. Vidal.
-Met with team about upcoming milestones.
-Crafted a Persona (Working Adult - Jim Sandoval).
-Updated Personal Log.
+* Went to first meeting with Dr. Vidal.
+* Met with team about upcoming milestones.
+* Crafted a Persona (Working Adult - Jim Sandoval).
+* Updated Personal Log.
 ***
 ### Week of September 2, 2019 through September 8, 2019
-Started personal log.
-Met with the team.
-Helped add milestones to issues, and helped with team organization.
-Downloaded Node.js. Downloaded the ionic framework.
+* Started personal log.
+* Met with the team.
+* Helped add milestones to issues, and helped with team organization.
+* Downloaded Node.js. Downloaded the ionic framework.
 ***
