@@ -1,3 +1,6 @@
+### 9/29/2019
+Worked on a detailed design with the team members. Still working on refining the designs to make it more visually appealing and have a smoother transition amongst the different screens.
+
 ### 9/22/2019
 Met with the group members, research and worked on Rough Designs. Getting ready to do Detail Designs.
 
