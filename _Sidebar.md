@@ -1,35 +1,35 @@
-### Personas
+## Personas
 
-## [Ivory](https://github.com/SCCapstone/AddMe/wiki/Ivory-(Persona))
+### [Ivory](https://github.com/SCCapstone/AddMe/wiki/Ivory-(Persona))
 
-[**Jim Sandoval**](https://github.com/SCCapstone/AddMe/wiki/Jim-Sandoval-(Persona))
+### [**Jim Sandoval**](https://github.com/SCCapstone/AddMe/wiki/Jim-Sandoval-(Persona))
 
-[**John Cenashire**](https://github.com/SCCapstone/AddMe/wiki/John-Cenashire-(Persona))
+### [**John Cenashire**](https://github.com/SCCapstone/AddMe/wiki/John-Cenashire-(Persona))
 
-### Designs
+## Designs
 
-[**Detailed Designs**](https://github.com/SCCapstone/AddMe/wiki/Detailed-Design)
+### [**Detailed Designs**](https://github.com/SCCapstone/AddMe/wiki/Detailed-Design)
 
-[**Rough Designs**](https://github.com/SCCapstone/AddMe/wiki/Rough-Designs)
+### [**Rough Designs**](https://github.com/SCCapstone/AddMe/wiki/Rough-Designs)
 
-### Member Logs
+## Member Logs
 
-[**Rohan Bhandari**](https://github.com/SCCapstone/AddMe/wiki/Rohan-Bhandari-Log)
+### [**Rohan Bhandari**](https://github.com/SCCapstone/AddMe/wiki/Rohan-Bhandari-Log)
 
-[**Joanna John**](https://github.com/SCCapstone/AddMe/wiki/Joanna-John-Log)
+### [**Joanna John**](https://github.com/SCCapstone/AddMe/wiki/Joanna-John-Log)
 
-[**Maheedhar Mandapati**](https://github.com/SCCapstone/AddMe/wiki/Maheedhar-Mandapati-Log)
+### [**Maheedhar Mandapati**](https://github.com/SCCapstone/AddMe/wiki/Maheedhar-Mandapati-Log)
 
-[**Samuel Menkus**](https://github.com/SCCapstone/AddMe/wiki/Samuel-Menkus-Log)
+### [**Samuel Menkus**](https://github.com/SCCapstone/AddMe/wiki/Samuel-Menkus-Log)
 
-[**Patrick Scott**](https://github.com/SCCapstone/AddMe/wiki/Patrick-Scott-Log)
+### [**Patrick Scott**](https://github.com/SCCapstone/AddMe/wiki/Patrick-Scott-Log)
 
-### Project and Teamwork
+## Project and Teamwork
 
-[**Project Description**](https://github.com/SCCapstone/AddMe/wiki/Project-Description)
+### [**Project Description**](https://github.com/SCCapstone/AddMe/wiki/Project-Description)
 
-[**Team Organization**](https://github.com/SCCapstone/AddMe/wiki/Team-Organization)
+### [**Team Organization**](https://github.com/SCCapstone/AddMe/wiki/Team-Organization)
 
-### Vidal Meetings
+## Vidal Meetings
 
-[**Vidal Meeting Notes**](https://github.com/SCCapstone/AddMe/wiki/Vidal-Meeting-Notes)
+### [**Vidal Meeting Notes**](https://github.com/SCCapstone/AddMe/wiki/Vidal-Meeting-Notes)
