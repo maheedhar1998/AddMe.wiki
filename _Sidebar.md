@@ -24,7 +24,7 @@
 
 ### [**Patrick Scott**](https://github.com/SCCapstone/AddMe/wiki/Patrick-Scott-Log)
 
-# Project and Teamwork
+# Project & Teamwork
 
 ### [**Project Description**](https://github.com/SCCapstone/AddMe/wiki/Project-Description)
 
