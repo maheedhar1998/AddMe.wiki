@@ -6,13 +6,13 @@
 
 ### [**John Cenashire**](https://github.com/SCCapstone/AddMe/wiki/John-Cenashire-(Persona))
 
-## Designs
+# Designs
 
 ### [**Detailed Designs**](https://github.com/SCCapstone/AddMe/wiki/Detailed-Design)
 
 ### [**Rough Designs**](https://github.com/SCCapstone/AddMe/wiki/Rough-Designs)
 
-## Member's Logs
+# Member's Logs
 
 ### [**Rohan Bhandari**](https://github.com/SCCapstone/AddMe/wiki/Rohan-Bhandari-Log)
 
@@ -24,12 +24,12 @@
 
 ### [**Patrick Scott**](https://github.com/SCCapstone/AddMe/wiki/Patrick-Scott-Log)
 
-## Project and Teamwork
+# Project and Teamwork
 
 ### [**Project Description**](https://github.com/SCCapstone/AddMe/wiki/Project-Description)
 
 ### [**Team Organization**](https://github.com/SCCapstone/AddMe/wiki/Team-Organization)
 
-## Vidal Meetings
+# Vidal Meetings
 
 ### [**Vidal Meeting Notes**](https://github.com/SCCapstone/AddMe/wiki/Vidal-Meeting-Notes)
