@@ -10,3 +10,6 @@ Met with group member to draw up rough designs. Updated Personal Log.
 
 # 9/29/19
 Met with group to discuss detailed designs
+
+# 10/6/19
+Did nothing
