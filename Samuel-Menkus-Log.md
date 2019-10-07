@@ -1,3 +1,7 @@
+### Week of September 30, 2019 through October 6, 2019
+* Started to design my app for the research milestone.
+* Updated Personal Log.
+***
 ### Week of September 23, 2019 through September 29, 2019
 * Went to meeting with Dr. Vidal.
 * Met with team about detailed designs.
