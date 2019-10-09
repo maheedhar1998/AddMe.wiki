@@ -1,3 +1,10 @@
+### Oct 9, 2019
+
+Discussed [#15](../issues/15).
+
+Discussed upcoming milestones.
+
+
 ### Sep 25, 2019
 Late:
 * Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
