@@ -1,3 +1,6 @@
+# Oct. 6, 2019
+Started working in the deliverables for milestone 3. Also did some research on QR code scanner native api for ionic.
+
 # Sep. 29, 2019
 Worked on the Deatailed Designs for a few days.  Helped redesign the home page. Also did final touch ups on stylizing the design.
 
