@@ -12,6 +12,8 @@
 
 ### [**Rough Designs**](https://github.com/SCCapstone/AddMe/wiki/Rough-Designs)
 
+### [**Requirements**]()
+
 # Member's Logs
 
 ### [**Rohan Bhandari**](https://github.com/SCCapstone/AddMe/wiki/Rohan-Bhandari-Log)
