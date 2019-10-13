@@ -8,11 +8,11 @@
 
 # Designs
 
+### [**Requirements**](https://github.com/SCCapstone/AddMe/wiki/Requirements)
+
 ### [**Detailed Designs**](https://github.com/SCCapstone/AddMe/wiki/Detailed-Design)
 
 ### [**Rough Designs**](https://github.com/SCCapstone/AddMe/wiki/Rough-Designs)
-
-### [**Requirements**](https://github.com/SCCapstone/AddMe/wiki/Requirements)
 
 # Member's Logs
 
