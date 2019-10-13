@@ -12,7 +12,7 @@
 
 ### [**Rough Designs**](https://github.com/SCCapstone/AddMe/wiki/Rough-Designs)
 
-### [**Requirements**]()
+### [**Requirements**](https://github.com/SCCapstone/AddMe/wiki/Requirements)
 
 # Member's Logs
 
