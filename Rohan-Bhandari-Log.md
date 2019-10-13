@@ -1,3 +1,6 @@
+### 10/06/2019
+Started working on the requirements and detailing how our app would like and what features it would have. Working on creating a simple Ionic application that works on phone.
+
 ### 9/29/2019
 Worked on a detailed design with the team members. Still working on refining the designs to make it more visually appealing and have a smoother transition amongst the different screens.
 
