@@ -17,6 +17,6 @@ Split up the responsibility for the detailed design milestone between the group.
 # 10.6.19
 started app development for research milestone.
 
-#10.13.19
+# 10.13.19
 completed app for research milestone. 
 Finished the requirements milestone.
