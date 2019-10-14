@@ -1,3 +1,6 @@
+# Oct. 13, 2019
+Finished the code for the research milestone. Worked on the list of requirements for the requirements milestone. Tried building my research app into apk.
+
 # Oct. 6, 2019
 Started working in the deliverables for milestone 3. Also did some research on QR code scanner native api for ionic.
 
