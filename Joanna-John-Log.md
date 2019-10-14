@@ -13,3 +13,10 @@ Conducted research on libraries for project.
 # 9.29.19
 Had a group meeting about the rough design and determined how to improve it. 
 Split up the responsibility for the detailed design milestone between the group. 
+
+# 10.6.19
+started app development for research milestone.
+
+#10.13.19
+completed app for research milestone. 
+Finished the requirements milestone.
