@@ -13,3 +13,6 @@ Met with group to discuss detailed designs
 
 # 10/6/19
 Did nothing
+
+# 10/13/19
+Worked on M3 Research milestone
