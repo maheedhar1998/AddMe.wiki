@@ -1,3 +1,11 @@
+### Week of October 7, 2019 through October 13, 2019
+* Went to meeting with Dr. Vidal.
+* Helped with the Requirements.
+  * Put in pictures.
+  * Created the issues for Proof of Concept.
+* Worked on app for research milestone.
+* Updated Personal Log.
+***
 ### Week of September 30, 2019 through October 6, 2019
 * Started to design my app for the research milestone.
 * Updated Personal Log.
