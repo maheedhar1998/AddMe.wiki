@@ -1,3 +1,16 @@
+### Oct 17, 2019
+POC Issues approved:
+
+[#23 User can see a List of their Contacts](../issues/23)  
+[#22 User can see their own profiles](../issues/22)  
+[#21 Generate a QR Code](../issues/21)  
+[#20 Activate the Authentication for Firebase](../issues/20)  
+[#19 Initiate Firebase database](../issues/19)  
+[#18 User can use the camera](../issues/18)  
+[#17 User can Sign Up](../issues/17)  
+[#16 Users can Login](../issues/16)  
+
+
 ### Oct 9, 2019
 
 Discussed [#15](../issues/15).
