@@ -1,8 +1,11 @@
+### 10/13/2019
+Completed the demo application for Ionic and completed all the requirements.
+
 ### 10/06/2019
 Started working on the requirements and detailing how our app would like and what features it would have. Additionally, Working on creating a simple Ionic application that works on phone.
 
 ### 9/29/2019
-Worked on a detailed design with the team members. Still working on refining the designs to make it more visually appealing and have a smoother transition amongst the different screens.
+Worked on a detailed design with the team members. Still working on refining the designs to make it more visually appealing and have a smoother transition among st the different screens.
 
 ### 9/22/2019
 Met with the group members, research and worked on Rough Designs. Getting ready to do Detail Designs.
