@@ -8,6 +8,8 @@
 
 # Designs
 
+### [**Architecture**](https://github.com/SCCapstone/AddMe/wiki/Architecture)
+
 ### [**Requirements**](https://github.com/SCCapstone/AddMe/wiki/Requirements)
 
 ### [**Detailed Designs**](https://github.com/SCCapstone/AddMe/wiki/Detailed-Design)
