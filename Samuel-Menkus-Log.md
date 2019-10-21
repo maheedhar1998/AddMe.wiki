@@ -1,3 +1,10 @@
+### Week of October 14, 2019 through October 20, 2019
+* Presented app for research milestone.
+* Met with team to work on the Architecture.
+  * Helped with models.
+  * Helped with database schema.
+* Updated Personal Log.
+***
 ### Week of October 7, 2019 through October 13, 2019
 * Went to meeting with Dr. Vidal.
 * Helped with the Requirements.
