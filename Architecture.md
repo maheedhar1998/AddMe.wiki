@@ -49,6 +49,9 @@
             * user: string
             * url: string
 
+## Maintaining State
+* Our app will maintain state to determine if user is logged in or not. This will be done in memory.
+
 ## Queries
    * Create User(Auth) - uses Authorization table
    * Get User Information
