@@ -20,3 +20,7 @@ started app development for research milestone.
 # 10.13.19
 completed app for research milestone. 
 Finished the requirements milestone.
+
+# 10.20.19
+assigned tasks for the architecture milestone.
+completed UML diagram.
