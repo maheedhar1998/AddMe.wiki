@@ -1,3 +1,6 @@
+# Oct. 20, 2019
+Worked on the model and veiws part of the architecture milestone. Helped write the firebase database schema for our app.
+
 # Oct. 13, 2019
 Finished the code for the research milestone. Worked on the list of requirements for the requirements milestone. Tried building my research app into apk.
 
