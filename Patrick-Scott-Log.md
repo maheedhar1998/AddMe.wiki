@@ -17,3 +17,6 @@ Did nothing
 # 10/13/19
 Worked on M3 Research milestone
 https://github.com/SCCapstone/m3-pkellz
+
+# 10/20/19
+Got together with group and worked on Architecture milestone.
