@@ -1,5 +1,7 @@
 ### Oct 23, 2019
 
+POC issues are approved. Time to start coding.
+
 For next meeting:
 * demo
 
