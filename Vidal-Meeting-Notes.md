@@ -1,3 +1,8 @@
+### Oct 23, 2019
+
+For next meeting:
+* demo
+
 ### Oct 17, 2019
 POC Issues approved:
 
