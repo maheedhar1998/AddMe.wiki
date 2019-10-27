@@ -1,3 +1,14 @@
+### Week of October 21, 2019 through October 27, 2019
+* Went to meeting with Dr. Vidal.
+* Worked on Source Control Milestone.
+   * Helped to update the ```README.md```.
+   * Pulled from the shared repo.
+   * Committed to the shared repo.
+   * Pushed to the shared repo.
+   * Merged to shared repo.
+   * Solved merge conflict.
+* Updated Personal Log.
+***
 ### Week of October 14, 2019 through October 20, 2019
 * Presented app for research milestone.
 * Met with team to work on the Architecture.
