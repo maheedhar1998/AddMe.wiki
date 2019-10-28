@@ -1,26 +1,29 @@
-# 9.8.19
-Formed teams. 
-Discussed meeting times. 
-Assigned roles for each team member.
+# 10.27.19
+edited repository for the app that was to be created for the source control milestone.
 
-# 9.15.19
-Split up the Description and Personas milestone so each member had one persona and the other two were in charge of the description and editing.
-Completed the Student Persona(Ivory).
-
-# 9.22.19
-Conducted research on libraries for project.
-
-# 9.29.19
-Had a group meeting about the rough design and determined how to improve it. 
-Split up the responsibility for the detailed design milestone between the group. 
-
-# 10.6.19
-started app development for research milestone.
+# 10.20.19
+assigned tasks for the architecture milestone.
+completed UML diagram.
 
 # 10.13.19
 completed app for research milestone. 
 Finished the requirements milestone.
 
-# 10.20.19
-assigned tasks for the architecture milestone.
-completed UML diagram.
+# 10.6.19
+started app development for research milestone.
+
+# 9.29.19
+Had a group meeting about the rough design and determined how to improve it. 
+Split up the responsibility for the detailed design milestone between the group.
+
+# 9.22.19
+Conducted research on libraries for project.
+
+# 9.15.19
+Split up the Description and Personas milestone so each member had one persona and the other two were in charge of the description and editing.
+Completed the Student Persona(Ivory).
+
+# 9.8.19
+Formed teams. 
+Discussed meeting times. 
+Assigned roles for each team member.
