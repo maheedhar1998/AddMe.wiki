@@ -20,3 +20,6 @@ https://github.com/SCCapstone/m3-pkellz
 
 # 10/20/19
 Got together with group and worked on Architecture milestone.
+
+# 10/27/10
+Got together with group over voice chat to work on Source Control milestone.
