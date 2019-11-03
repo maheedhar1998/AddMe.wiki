@@ -21,5 +21,8 @@ https://github.com/SCCapstone/m3-pkellz
 # 10/20/19
 Got together with group and worked on Architecture milestone.
 
-# 10/27/10
+# 10/27/19
 Got together with group over voice chat to work on Source Control milestone.
+
+# 11/3/19
+Got together with group over voice chat to work on Ethical, Legal, and Security Considerations milestone.
