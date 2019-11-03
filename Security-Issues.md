@@ -6,7 +6,7 @@
 
 
 ***
-1. Identify possible attack vectors, that is, ways malicious users could try to use your software to escalate their privileges. This includes root access to your server, access to other user’s sensitive information (say via XSS attacks), root access to your database, etc. Explain the protection plan.
+2. Identify possible attack vectors, that is, ways malicious users could try to use your software to escalate their privileges. This includes root access to your server, access to other user’s sensitive information (say via XSS attacks), root access to your database, etc. Explain the protection plan.
 
    * The only way to escalate a user’s privileges is to gain access to the firebase permissions file hosted on firebase. This would be almost impossible as the firebase permission file is encrypted and stored on Google servers and only our backend authors have access to it.
 
