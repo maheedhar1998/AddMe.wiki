@@ -1,3 +1,9 @@
+# Nov. 3, 2019
+Worked on the Ethical and Security risks for the 10th milestone. Connected our blank app to firebase backend.
+
+# Oct. 27, 2019
+Initialized a blank Ionic App. Pushed it my branch on github (mgclWrhs) and merged my branch with the master branch.
+
 # Oct. 20, 2019
 Worked on the model and veiws part of the architecture milestone. Helped write the firebase database schema for our app.
 
