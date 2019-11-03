@@ -34,6 +34,14 @@
 
 ### [**Team Organization**](https://github.com/SCCapstone/AddMe/wiki/Team-Organization)
 
+# Issues
+
+### [**Ethical**](https://github.com/SCCapstone/AddMe/wiki/Ethical-Issues)
+
+### [**Legal**](https://github.com/SCCapstone/AddMe/wiki/Legal-Issues)
+
+### [**Security**](https://github.com/SCCapstone/AddMe/wiki/Security-Issues)
+
 # Vidal Meetings
 
 ### [**Vidal Meeting Notes**](https://github.com/SCCapstone/AddMe/wiki/Vidal-Meeting-Notes)
