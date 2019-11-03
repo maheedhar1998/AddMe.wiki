@@ -1,3 +1,7 @@
+# Home
+
+### [**Home**](https://github.com/SCCapstone/AddMe/wiki)
+
 # Personas
 
 ### [Ivory](https://github.com/SCCapstone/AddMe/wiki/Ivory-(Persona))
