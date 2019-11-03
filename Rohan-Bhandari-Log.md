@@ -1,3 +1,12 @@
+### 10/04/2019
+Explored and worked on establishing solutions to legal, ethical and security concerns. Made decisions about how we would deal if faced with them. 
+
+### 10/27/2019
+Worked on Source Control. Exploring Ionic development.
+
+### 10/20/2019
+Worked on establishing and setting up the architecture for our application. Made technical decisions about how to store information and access it.
+
 ### 10/13/2019
 Completed the demo application for Ionic and completed all the requirements.
 
