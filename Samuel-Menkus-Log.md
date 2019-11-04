@@ -1,3 +1,10 @@
+### Week of October 28, 2019 through November 3, 2019
+* Worked on Ethical, Legal, and Security Milestone with team.
+   * Helped with Legal Issues.
+   * Helped with Ethical Issues.
+   * Helped with Security Issues.
+* Updated Personal Log.
+***
 ### Week of October 21, 2019 through October 27, 2019
 * Went to meeting with Dr. Vidal.
 * Worked on Source Control Milestone.
