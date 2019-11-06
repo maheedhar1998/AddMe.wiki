@@ -1,3 +1,10 @@
+### Nov 6, 2019
+Demo: hello world. angular ionic. login page starting to work
+
+For next meeting:
+- demo: firebase login, navigation, ....
+
+
 ### Oct 23, 2019
 
 POC issues are approved. Time to start coding.
