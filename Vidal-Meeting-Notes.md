@@ -1,5 +1,5 @@
 ### Nov 6, 2019
-Demo: hello world. angular ionic. login page starting to work
+Demo: hello world. angular ionic. login page starting to work.
 
 For next meeting:
 - demo: firebase login, navigation, ....
