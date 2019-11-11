@@ -1,3 +1,8 @@
+### Week of November 4, 2019 through November 10, 2019
+* Went to meeting with Dr. Vidal.
+* Met with team about what each team member was responsible for.
+* Updated Personal Log.
+***
 ### Week of October 28, 2019 through November 3, 2019
 * Worked on Ethical, Legal, and Security Milestone with team.
    * Helped with Legal Issues.
