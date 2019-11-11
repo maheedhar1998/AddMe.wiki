@@ -26,3 +26,6 @@ Got together with group over voice chat to work on Source Control milestone.
 
 # 11/3/19
 Got together with group over voice chat to work on Ethical, Legal, and Security Considerations milestone.
+
+# 11/10/19
+Built first version of Sign Up page
