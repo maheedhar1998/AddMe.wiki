@@ -1,3 +1,6 @@
+# Nov. 10, 2019
+Worked on integrating fire base into the app. also created a service module that will implement all of our backend functions. Tied together the login page with the service to make user login work properly.
+
 # Nov. 3, 2019
 Worked on the Ethical and Security risks for the 10th milestone. Connected our blank app to firebase backend.
 
