@@ -1,4 +1,10 @@
-### 10/04/2019
+### 11/17/2019
+Completed the sign up page and login page. Fire base is working. Working on getting QR technology working with our application as well. 
+
+### 11/10/2019
+Started working on writing actual code for the application. Working on the back end development. Authenticating fire base. 
+
+### 11/03/2019
 Explored and worked on establishing solutions to legal, ethical and security concerns. Made decisions about how we would deal if faced with them. 
 
 ### 10/27/2019
