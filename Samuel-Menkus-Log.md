@@ -1,3 +1,10 @@
+### Week of November 11, 2019 through November 17, 2019
+* Met with group members to work on connecting Signup page with Firebase.
+* Worked on Home page tabs.
+   * Contact Tab now sends user to the Contact page.
+* Looked at some libraries for implementing QR code generation.
+* Updated Personal Log.
+***
 ### Week of November 4, 2019 through November 10, 2019
 * Went to meeting with Dr. Vidal.
 * Met with team about what each team member was responsible for.
