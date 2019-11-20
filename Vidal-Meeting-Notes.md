@@ -1,3 +1,13 @@
+### Nov 20, 2019
+Did not attend:
+* Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
+
+Demo:
+* Login and account creating using firebase, logout
+* Menu, personal profile, qr page
+
+Good progress. On track.
+
 ### Nov 6, 2019
 Demo: hello world. angular ionic. login page starting to work.
 
