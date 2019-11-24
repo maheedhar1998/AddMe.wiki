@@ -1,3 +1,19 @@
+### Week of November 18, 2019 through November 24, 2019
+* Met with group to work on implementing navigation.
+   * Home can navigate to the camera, qrcode.
+   * Home tab on Contacts page now navigates to the Home page.
+   * Camera, Qrcode pages navigate back to the Home page.
+* Tabs light up when selected.
+   * On Home page, Home tab selected.
+   * On Contact page, Contacts tab selected.
+* Went to meeting with Dr. Vidal.
+* QR code generates.
+   * Used the ```ngx-qrcode2``` library.
+   * TODO
+      * Make bigger.
+      * Use info from Firebase.
+* Updated Personal Log.
+***
 ### Week of November 11, 2019 through November 17, 2019
 * Met with group members to work on connecting Signup page with Firebase.
 * Worked on Home page tabs.
