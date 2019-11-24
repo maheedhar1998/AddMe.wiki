@@ -29,3 +29,6 @@ Got together with group over voice chat to work on Ethical, Legal, and Security 
 
 # 11/10/19
 Built first version of Sign Up page
+
+# 11/17/19
+Built the home page
