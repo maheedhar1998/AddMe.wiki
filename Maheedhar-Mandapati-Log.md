@@ -1,3 +1,12 @@
+# Dec. 1, 2019
+I started working on the camera page to build-out a QR scanner. I had to do some additional research on the native library to access the camera.
+
+# Nov. 24, 2019
+Finished developing the backend classes. Reconfigured the backend service provider for the app to use the new backend classes properly.
+
+# Nov. 17, 2019
+Worked on the backend to develop required objects described in the architecture page. Created a new backend classes file store there object declarations in.
+
 # Nov. 10, 2019
 Worked on integrating fire base into the app. also created a service module that will implement all of our backend functions. Tied together the login page with the service to make user login work properly.
 
