@@ -1,8 +1,14 @@
+### 11/01/2019
+I started stylizing the pages and worked on getting the QR code scanning using the camera feature and updated the personal log.
+
+### 11/24/2019
+Completed the demo. Worked on contact, profile and getting the camera function working as well. Updated the personal log.
+ 
 ### 11/17/2019
-Completed the sign up page and login page. Fire base is working. Working on getting QR technology working with our application as well. 
+Completed the sign-up page and login page. Firebase is working. Working on getting QR technology working with our application as well. 
 
 ### 11/10/2019
-Started working on writing actual code for the application. Working on the back end development. Authenticating fire base. 
+I started working on writing the actual code for the application. Working on the back end development. Authenticating firebase. 
 
 ### 11/03/2019
 Explored and worked on establishing solutions to legal, ethical and security concerns. Made decisions about how we would deal if faced with them. 
@@ -20,7 +26,7 @@ Completed the demo application for Ionic and completed all the requirements.
 Started working on the requirements and detailing how our app would like and what features it would have. Additionally, Working on creating a simple Ionic application that works on phone.
 
 ### 9/29/2019
-Worked on a detailed design with the team members. Still working on refining the designs to make it more visually appealing and have a smoother transition among st the different screens.
+Worked on a detailed design with the team members. Still working on refining the designs to make it more visually appealing and have a smoother transition amongst the different screens.
 
 ### 9/22/2019
 Met with the group members, research and worked on Rough Designs. Getting ready to do Detail Designs.
