@@ -1,3 +1,8 @@
+### Week of November 25, 2019 through December 1, 2019
+* No meeting because Thanksgiving.
+   * My part mostly done.
+* Updated Personal Log.
+***
 ### Week of November 18, 2019 through November 24, 2019
 * Met with group to work on implementing navigation.
    * Home can navigate to the camera, qrcode.
