@@ -1,4 +1,4 @@
-### 11/01/2019
+### 12/01/2019
 I started stylizing the pages and worked on getting the QR code scanning using the camera feature and updated the personal log.
 
 ### 11/24/2019
