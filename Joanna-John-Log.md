@@ -1,3 +1,18 @@
+# 12.1.19
+
+
+# 11.24.19
+
+
+# 11.17.19
+
+
+# 11.10.19
+
+
+# 11.3.19
+
+
 # 10.27.19
 edited repository for the app that was to be created for the source control milestone.
 
