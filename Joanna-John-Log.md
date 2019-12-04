@@ -1,17 +1,23 @@
 # 12.1.19
-
+Added profile image
+Added edit profile button and Back button
+Added tabs
+Stylized the login page
 
 # 11.24.19
-
+Started the user profile page.
+Created list of user's social media accounts
+Separated list by type of social media account
 
 # 11.17.19
-
+Nothing
 
 # 11.10.19
-
+Created email and password input for login.
+Created login button and create account option that leads to "sign up" page
 
 # 11.3.19
-
+Started login page.
 
 # 10.27.19
 edited repository for the app that was to be created for the source control milestone.
