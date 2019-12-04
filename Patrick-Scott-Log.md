@@ -32,3 +32,9 @@ Built first version of Sign Up page
 
 # 11/17/19
 Built the home page
+
+# 11/24/19
+Did nothing
+
+# 12/1/19
+Did nothing
