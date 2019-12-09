@@ -1,3 +1,11 @@
+### Week of December 2, 2019 through December 8, 2019
+* Met with group for last minute updates to Proof of Concept.
+   * Button styles are all the same.
+   * QR Code generates correct data from firebase database.
+* Went to group presentation on Saturday, December 7, 2019.
+* Filled out group member assessment forms.
+* Updated Personal Log.
+***
 ### Week of November 25, 2019 through December 1, 2019
 * No meeting because Thanksgiving.
    * My part mostly done.
