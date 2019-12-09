@@ -38,3 +38,7 @@ Did nothing
 
 # 12/1/19
 Did nothing
+
+# 12/8/19
+Went to group presentation
+Filled out group member assessment forms.
