@@ -1,3 +1,14 @@
+### Jan 22, 2020
+* Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
+
+Looking into testing. 
+
+* [Testing - Ionic Documentation](https://ionicframework.com/docs/building/testing)
+
+For next meeting:
+- testing: discuss
+- add Beta Issues
+
 ### Nov 20, 2019
 Did not attend:
 * Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
