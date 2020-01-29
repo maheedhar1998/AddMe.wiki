@@ -1,3 +1,9 @@
+# Jan. 25, 2020
+I modified two unit tests that would test the firebase login function that was written by Patrick to include valid expect statements. I started working on the behavioral test but having errors. I also bridged the connection that allows the camera page to add someone to the user's contacts.
+ 
+# Jan. 18, 2020
+I started writing the profile object for backend classes. Fixed the home page so the image on the home page shows up on the native app. Modify the contact page display actual contacts dynamically.
+
 # Dec. 1, 2019
 I started working on the camera page to build-out a QR scanner. I had to do some additional research on the native library to access the camera.
 
