@@ -1,7 +1,10 @@
-# Jan. 25, 2020
+# Feb. 02, 2020
+I finished the behavioral test to work properly. I also changed the root page of the app to be home page and if no one is logged in the page navigates to login page.
+
+# Jan. 26, 2020
 I modified two unit tests that would test the firebase login function that was written by Patrick to include valid expect statements. I started working on the behavioral test but having errors. I also bridged the connection that allows the camera page to add someone to the user's contacts.
  
-# Jan. 18, 2020
+# Jan. 19, 2020
 I started writing the profile object for backend classes. Fixed the home page so the image on the home page shows up on the native app. Modify the contact page display actual contacts dynamically.
 
 # Dec. 1, 2019
