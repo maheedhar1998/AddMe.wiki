@@ -1,4 +1,4 @@
-#2.2.20
+# 2.2.20
 Researched how to perform unit test/ behavioral tests on app
 Started re-formatting of user profile page
 
