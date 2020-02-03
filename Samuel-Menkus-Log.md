@@ -1,3 +1,8 @@
+### Week of January 20, 2020 through January 26, 2020
+* Went to meeting with Dr. Vidal.
+* Met with team about Beta Release Issues.
+* Met with team to start figuring out testing.
+***
 ### Week of January 13, 2020 through January 19, 2020
 * Discussed with group about times that were available to meet with Dr. Vidal.
 ***
