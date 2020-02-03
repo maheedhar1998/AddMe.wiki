@@ -1,3 +1,15 @@
+### 2/2/2020
+Working on the beta release features mostly getting the UI ready to be integrated with the backend.
+
+### 1/26/2020
+Worked on the unit and behavioral testing.
+
+### 1/19/2020
+Worked on designing and UI components.
+
+### 12/08/2019
+Designs and presentation.
+
 ### 12/01/2019
 I started stylizing the pages and worked on getting the QR code scanning using the camera feature and updated the personal log.
 
