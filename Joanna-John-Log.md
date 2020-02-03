@@ -1,3 +1,7 @@
+#2.2.20
+Researched how to perform unit test/ behavioral tests on app
+Started re-formatting of user profile page
+
 # 12.1.19
 Added profile image
 Added edit profile button and Back button
