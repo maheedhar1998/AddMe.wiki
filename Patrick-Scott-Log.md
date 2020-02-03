@@ -42,3 +42,7 @@ Did nothing
 # 12/8/19
 Went to group presentation
 Filled out group member assessment forms.
+
+# 2/2 19
+Met with group MWF
+Worked on unit test
