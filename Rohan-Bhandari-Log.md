@@ -1,11 +1,11 @@
 ### 2/2/2020
-Working on the beta release features mostly getting the UI ready to be integrated with the backend.
+Working on the beta release features mostly getting the UI ready to be integrated with the backend. Trying to figure out social media integration.
 
 ### 1/26/2020
-Worked on the unit and behavioral testing.
+Worked on the unit and behavioral testing. Extensively designed our UI for the app to get it working for the beta release.
 
 ### 1/19/2020
-Worked on designing and UI components.
+Worked on designing and UI components. Getting started with the semester and catching up with work.
 
 ### 12/08/2019
 Designs and presentation.
