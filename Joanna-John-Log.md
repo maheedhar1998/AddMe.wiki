@@ -1,12 +1,12 @@
 # 2.2.20
-Researched how to perform unit test/ behavioral tests on app
+Researched how to perform unit test/ behavioral tests on app.
 Started re-formatting of user profile page
 
 # 12.1.19
-Added profile image
-Added edit profile button and Back button
-Added tabs
-Stylized the login page
+Added profile image.
+Added edit profile button and Back button.
+Added tabs.
+Stylized the login page.
 
 # 11.24.19
 Started the user profile page.
