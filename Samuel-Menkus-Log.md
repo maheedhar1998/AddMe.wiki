@@ -1,3 +1,6 @@
+### Week of January 13, 2020 through January 19, 2020
+* Discussed with group about times that were available to meet with Dr. Vidal.
+***
 ### Week of December 2, 2019 through December 8, 2019
 * Met with group for last minute updates to Proof of Concept.
    * Button styles are all the same.
