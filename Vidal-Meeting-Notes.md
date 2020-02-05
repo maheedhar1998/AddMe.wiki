@@ -1,3 +1,22 @@
+### Feb 5, 2020
+* Samuel Menkus [@samuelmenkus](https://github.com/samuelmenkus)
+* Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
+
+Readme looks OK for test instructions.
+
+Beta Issues approved:
+
+[#58 UI Optimization](../issues/58)  
+[#57 Be able to CRUD profiles](../issues/57)  
+[#56 Link and Redirect to Accounts](../issues/56)  
+[#55 Be able to CRUD Social Media Accounts](../issues/55)  
+[#54 Be able to CRUD Contacts](../issues/54)  
+[#53 Read QR code to add a Contact](../issues/53)  
+
+For next meeting:
+- Work on Beta Issues
+- demo
+
 ### Jan 22, 2020
 * Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
 
