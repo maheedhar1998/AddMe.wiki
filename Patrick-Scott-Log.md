@@ -43,6 +43,9 @@ Did nothing
 Went to group presentation
 Filled out group member assessment forms.
 
-# 2/2 19
+# 2/2 20
 Met with group MWF
 Worked on unit test
+
+# 2/9/20
+Did nothing
