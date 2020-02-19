@@ -1,3 +1,13 @@
+### Feb 19, 2020
+
+Working on social media integration: profile has list of sm accounts.
+
+demo:
+* view user's profile page which has links to their sm sites.
+
+For next meeting:
+- demo
+
 ### Feb 5, 2020
 * Samuel Menkus [@samuelmenkus](https://github.com/samuelmenkus)
 * Maheedhar Mandapati [@maheedhar1998](https://github.com/maheedhar1998)
