@@ -1,3 +1,12 @@
+### 2/23/2020
+Working towards integrating more social media platforms with the app like Instagram, Snapchat, etc. Developed UI for home screen and contacts profile for easy navigation. 
+
+### 2/16/2020
+Facebook is integrated with the app. Worked on generating QR codes and transferring information about the user profile using QR codes. 
+
+### 2/9/2020
+Worked on developing the UI to support the back end functionality. Helped with back end functionality specifically integrating with social media platforms.
+
 ### 2/2/2020
 Working on the beta release features mostly getting the UI ready to be integrated with the backend. Trying to figure out social media integration.
 
