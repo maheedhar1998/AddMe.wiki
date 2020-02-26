@@ -1,4 +1,18 @@
-### Week of January 27 through February 2, 2020
+### Week of February 24, 2020 through March 1, 2020
+* Worked on 
+* Updated Personal Log.
+***
+### Week of February 17, 2020 through February 23, 2020
+* Went to meeting with Dr. Vidal.
+* Worked on CRUD social media accounts.
+***
+### Week of February 10, 2020 through February 16, 2020
+* Nothing.
+***
+### Week of February 3, 2020 through February 9, 2020
+* Nothing.
+*** 
+### Week of January 27, 2020 through February 2, 2020
 * Met with team to work on testing and Beta Release issues.
 * Updated Personal Log.
 ***
