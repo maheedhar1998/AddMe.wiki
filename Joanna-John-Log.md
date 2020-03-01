@@ -1,3 +1,17 @@
+# 3.1.20
+changed how the grid for icons on the profile page is created to be done from the type script file
+update page swipe function
+
+# 2.23.20
+began attempt to implement page swipe functionality
+
+# 2.16.20
+Grid formatting changes
+Addition of avatar with user profile information (name, bio, etc..)
+
+# 2.9.20
+Added grid of clickable social media icons that will be used to share the user's media profiles to the profile page
+
 # 2.2.20
 Researched how to perform unit test/ behavioral tests on app.
 Started re-formatting of user profile page
