@@ -52,3 +52,6 @@ Did nothing
 
 # 2/16/20
 Did nothing
+
+# 3/1/20
+Met with team on Friday
