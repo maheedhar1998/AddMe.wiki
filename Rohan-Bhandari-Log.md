@@ -1,3 +1,6 @@
+### 3/1/2020
+Worked on Beta release, Fixed the profile issues and Backend issues. 
+
 ### 2/23/2020
 Working towards integrating more social media platforms with the app like Instagram, Snapchat, etc. Developed UI for home screen and contacts profile for easy navigation. 
 
