@@ -1,3 +1,11 @@
+### Mar 4, 2020
+
+
+For next meeting:
+- Add RC1 Issues: not done for beta, missing features from Requirements, let user pick which social to share, upload prfile photo, focus on usability.
+- demo
+
+
 ### Feb 19, 2020
 
 Working on social media integration: profile has list of sm accounts.
