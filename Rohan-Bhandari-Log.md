@@ -1,3 +1,12 @@
+### 3/22/2020
+Less progress due to the current environment but working on social media integration.
+
+### 3/15/2020
+Spring break worked on the picture's functionality.
+
+### 3/8/2020
+I started working on RC1, getting the pictures from the phone gallery.
+
 ### 3/1/2020
 Worked on Beta release, Fixed the profile issues and Backend issues. 
 
