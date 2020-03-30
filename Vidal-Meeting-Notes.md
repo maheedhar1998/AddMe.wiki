@@ -1,3 +1,13 @@
+### Mar 30, 2020
+
+RC1 Issues:
+
+[#83 Editing Contacts and Social Accounts](../issues/83)  
+[#82 Edit and Update Profile/Account Information](../issues/82)  
+[#81 Camera and Photo upload to Profile Picture](../issues/81)  
+[#80 Bug Fixes and UI Optimization](../issues/80)  
+[#79 Platform Specific Social Media Integration](../issues/79)  
+
 ### Mar 4, 2020
 
 
