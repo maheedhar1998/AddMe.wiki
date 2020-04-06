@@ -59,3 +59,5 @@ Met with team on Friday
 # 3/8/20
 Spring break
 
+# 4/6/20
+Met with group over Discord voice call. Worked on app for RC1
