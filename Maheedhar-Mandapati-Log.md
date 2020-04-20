@@ -1,3 +1,6 @@
+# Mar. 08, 2020
+
+
 # Mar. 01, 2020
 Worked on fixing the backend deletion for user contacts and social accounts. Also created user contacts page and the necessary popover elements.
 
