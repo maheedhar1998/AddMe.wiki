@@ -1,5 +1,5 @@
-# Mar. 08, 2020
-
+# Mar. 08, 2020 - Apr. 19, 2020
+Worked on fixing numerous backend issues. Implemented the profile picture upload, take, and select functionality. I also generated a native Icon for the app. 
 
 # Mar. 01, 2020
 Worked on fixing the backend deletion for user contacts and social accounts. Also created user contacts page and the necessary popover elements.
