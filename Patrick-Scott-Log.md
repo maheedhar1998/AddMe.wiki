@@ -64,3 +64,6 @@ Met with group over Discord voice call. Worked on app for RC1
 
 # 4/12/20
 Met with group over Discord call to discuss plans for 1.0 Release
+
+# 4/19/20
+Work on bug fixes from RC1
