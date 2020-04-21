@@ -1,3 +1,15 @@
+### 4/20/2020
+Working on bug fixes..
+
+### 4/13/2020
+COntinued working and fixing bugs.
+
+### 4/06/2020
+Logo Development and social media integration.
+
+### 3/29/2020
+worked on RC1.
+
 ### 3/22/2020
 Less progress due to the current environment but working on social media integration.
 
