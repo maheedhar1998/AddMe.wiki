@@ -1,3 +1,24 @@
+# 4.19.20
+work on website/video deadline
+
+# 4.12.20
+Worked on quality assurance of other team
+
+# 4.5.20
+RC1 work assigned within group over discord call
+
+# 3.29.20
+worked on fixing bugs
+
+# 3.22.20
+worked on UI changes
+
+# 3.15.20
+Extended Spring Break due to virus
+
+# 3.8.20
+Spring Break
+
 # 3.1.20
 changed how the grid for icons on the profile page is created to be done from the type script file
 update page swipe function
