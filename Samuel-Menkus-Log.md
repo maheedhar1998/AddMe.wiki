@@ -1,5 +1,36 @@
+### Week of April 27, 2020 through May 3, 2020
+* Updated Personal Log.
+* Filled out group member assessment forms.
+***
+### Week of April 20, 2020 through April 26, 2020
+* Removed the possibility of duplicate social media accounts.
+***
+### Week of April 13, 2020 through April 19, 2020
+* Did Nothing.
+***
+### Week of April 6, 2020 through April 12, 2020
+* Helped with progress report.
+***
+### Week of March 30, 2020 through April 5, 2020
+* Specific Social Media Integration.
+* Set up editing for Social Media accounts.
+* Edit contacts start.
+***
+### Week of March 23, 2020 through March 29, 2020
+* Helped with progress report.
+***
+### Week of March 16, 2020 through March 22, 2020
+* Spring Break Extension. did Nothing.
+***
+### Week of March 9, 2020 through March 15, 2020
+* Spring Break. Did Nothing.
+***
+### Week of March 2, 2020 through March 8, 2020\
+* Went to meeting with Dr. Vidal.
+* Edited how social media accounts were displayed.
+***
 ### Week of February 24, 2020 through March 1, 2020
-* Worked on 
+* Worked on Beta Release.
 * Updated Personal Log.
 ***
 ### Week of February 17, 2020 through February 23, 2020
