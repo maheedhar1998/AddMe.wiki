@@ -67,3 +67,6 @@ Met with group over Discord call to discuss plans for 1.0 Release
 
 # 4/19/20
 Work on bug fixes from RC1
+
+# 4/26/20
+Work on bug fixes for 1.0
