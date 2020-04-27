@@ -1,6 +1,9 @@
-### 4/20/2020
-Working on bug fixes..
+### 4/27/2020
+Getting the app fully working, making it aesthetically appealing.
 
+### 4/20/2020
+Worked on fixing bugs.
+ 
 ### 4/13/2020
 COntinued working and fixing bugs.
 
