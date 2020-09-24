@@ -2,14 +2,6 @@
 
 ### [**Home**](https://github.com/SCCapstone/AddMe/wiki)
 
-# Personas
-
-### [Ivory](https://github.com/SCCapstone/AddMe/wiki/Ivory-(Persona))
-
-### [**Jim Sandoval**](https://github.com/SCCapstone/AddMe/wiki/Jim-Sandoval-(Persona))
-
-### [**John Cenashire**](https://github.com/SCCapstone/AddMe/wiki/John-Cenashire-(Persona))
-
 # Designs
 
 ### [**Architecture**](https://github.com/SCCapstone/AddMe/wiki/Architecture)
@@ -45,7 +37,3 @@
 ### [**Legal**](https://github.com/SCCapstone/AddMe/wiki/Legal-Issues)
 
 ### [**Security**](https://github.com/SCCapstone/AddMe/wiki/Security-Issues)
-
-# Vidal Meetings
-
-### [**Vidal Meeting Notes**](https://github.com/SCCapstone/AddMe/wiki/Vidal-Meeting-Notes)
